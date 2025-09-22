@@ -1,13 +1,15 @@
 {
-  "name": "hotel-booking-backend",
+  "name": "hotel-booking-frontend",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "start": "node index.js"
+    "start": "parcel src/index.html --port 3000",
+    "build": "parcel build src/index.html -d build"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5",
-    "body-parser": "^1.20.2"
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.9.3"
   }
 }
